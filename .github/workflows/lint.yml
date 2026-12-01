@@ -1,7 +1,7 @@
 #what is the goal of your workflow
 #Goal: whenever somone changes the python code the linter will chack if the syntex format indentation (linting) is correct or not
 
-name: Auto linter
+name: Auto Linter
 
 on: 
   push: 
