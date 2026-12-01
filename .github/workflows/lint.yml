@@ -14,9 +14,14 @@ jobs:
     steps:
       - name: Checkoutclone the code
         uses: actions/checkout@v7
+        
         #this step installing the linting tool
       - name: Install Linter
         run: pip install ruff
+        
+        # Run Ruff linter
+      - name: Run Ruff
+        run: ruff check
         
 
         
