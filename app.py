@@ -4,9 +4,9 @@ app = Flask (_name_)
 
 
 @app.route('/')
-def hello_world();
+def hello_world():
   return render_template('index.html')
 
 @app.route('/health')
-def health();
+def health():
   return 'server is up and running'
