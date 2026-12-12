@@ -21,7 +21,7 @@ jobs:
         
         # Run Ruff linter
       - name: Run Ruff
-        run: ruff check
+        run: ruff check .
         
 
         
