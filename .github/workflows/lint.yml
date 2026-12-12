@@ -5,7 +5,10 @@ name: Auto Linter
 
 on: 
   push: 
-    paths: "*.py"
+    paths: "**.py"
+  pull_request:
+    paths:
+      - "**.py"
 
 jobs:
   code:
